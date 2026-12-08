@@ -6,6 +6,6 @@ eigenlayer:
     cli:
       version: 0.13.1
   eoracle:
-    version: latest
+    version: v2.0.12 # was latest; packages need a fixed tag
     cli:
       version: 0.0.12
