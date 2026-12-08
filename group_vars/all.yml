@@ -19,6 +19,8 @@ tmp_dir: /tmp
 eigenlayer:
   eigenda:
     source_url: ghcr.io/layr-labs/eigenda/opr-node
+    # packages built from source_url by .github/workflows/publish-binary.yml
+    binary_source_url: https://encapsulate-node-binaries.nyc3.digitaloceanspaces.com/eigenlayer
     cli:
       source_url: https://github.com/Layr-Labs/eigenlayer-cli/releases/download
     srs:
@@ -32,6 +34,8 @@ eigenlayer:
       node_api_port: 9093
   eoracle:
     source_url: eoracle/data-validator
+    # packages built from source_url by .github/workflows/publish-binary.yml
+    binary_source_url: https://encapsulate-node-binaries.nyc3.digitaloceanspaces.com/eigenlayer
     cli:
       source_url: https://github.com/Eoracle/Eoracle-operator-cli/releases/download
     ports:

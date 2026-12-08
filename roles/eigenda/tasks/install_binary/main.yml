@@ -1,6 +1,12 @@
 ---
-- name: Include extract eigenDA binary task for eigenlayer node
-  ansible.builtin.include_tasks: extract_eigenda_binary.yml
+- name: Install the EigenDA node package
+  ansible.builtin.include_tasks: tasks/install_package.yml
+  vars:
+    package_base_url: "{{ eigenlayer.eigenda.binary_source_url }}"
+    package_component: eigenda
+    package_version: "{{ eigenlayer.eigenda.version }}"
+    package_files:
+      - { src: bin/node, dest: "{{ eigenda_bin_dir }}/{{ service_identifier }}", mode: "0755" }
 
 - name: Include download binary task for eigenlayer-cli
   ansible.builtin.include_tasks: download_cli_binary.yml
